@@ -42,8 +42,13 @@ gcc main.c -o ajedrez
 
 ## Capturas / Screenshots ♔ ♕
 
-<!-- Descomenta y cambia la ruta cuando subas tus imágenes:
+### Windows
 <p align="center">
-  <img src="assets/captura.png" alt="Vista del tablero en terminal" width="600" />
+  <img src="capturas/windows1.jpeg" alt="Terminal Chess en Windows - captura 1" width="48%" />
+  <img src="capturas/windows2.jpeg" alt="Terminal Chess en Windows - captura 2" width="48%" />
 </p>
--->
+
+### Linux
+<p align="center">
+  <img src="capturas/Linux1.png" alt="Terminal Chess en Linux - captura 2" width="70%" />
+</p>
