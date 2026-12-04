@@ -18,12 +18,13 @@
 #define BLANCO  1
 #define NEGRO  -1
 
-static const char* nombres_temas[] = {"Clasico", "Azul", "Verde", "Rojo"};
+static const char* nombres_temas[] = {"Clasico", "Azul", "Verde", "Rojo", "Morado"};
 static const int colores_temas[][2] = {
     {47, 100},
     {106, 44},
     {102, 42},
-    {101, 41}
+    {101, 41},
+    {105, 45}
 };
 static int tema_tablero = 0;
 
@@ -701,9 +702,9 @@ void mostrar_configuracion(void) {
             break;
         }
         if (tecla == TECLA_IZQUIERDA || tecla == 'a' || tecla == 'A') {
-            tema_tablero = (tema_tablero + 3) % 4;
+            tema_tablero = (tema_tablero + 4) % 5;
         } else if (tecla == TECLA_DERECHA || tecla == 'd' || tecla == 'D') {
-            tema_tablero = (tema_tablero + 1) % 4;
+            tema_tablero = (tema_tablero + 1) % 5;
         }
     }
 }
